@@ -1,0 +1,23 @@
+{
+  "name": "sdet-portfolio-full-flow",
+  "version": "1.0.0",
+  "description": "The repos for learning full process how to apply AI into testing process\r I will learn about testing process, automatio, CI/CD, git, report... that can use AI to cover all of them",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/thaotrant/sdet-portfolio-full-flow.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/thaotrant/sdet-portfolio-full-flow/issues"
+  },
+  "homepage": "https://github.com/thaotrant/sdet-portfolio-full-flow#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@types/node": "^26.6.11"
+  }
+}
