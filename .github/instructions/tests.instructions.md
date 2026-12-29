@@ -1,5 +1,5 @@
 ---
-applyTo: "tests/**/*.spec.ts"
+applyTo: "tests/e2e/**/*.spec.ts"
 ---
 
 # End-to-end test rules

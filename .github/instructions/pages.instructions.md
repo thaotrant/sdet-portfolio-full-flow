@@ -7,6 +7,7 @@ applyTo: "pages/**/*.page.ts"
 ## Locators and waiting
 
 - Prefer locators in this order: `getByRole`, `getByLabel`, `getByPlaceholder`, `getByText`, then `getByTestId`.
+- Some elements don't have role, label or placeholder, or violent to another element, need to have a fallback to element id
 - Do not use XPath selectors or styling classes as locators.
 - Never use `waitForTimeout`. Rely on Playwright auto-waiting and web-first behavior.
 
